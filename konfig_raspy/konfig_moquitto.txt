@@ -1,0 +1,15 @@
+sudo nano /etc/mosquitto/conf.d/custom.conf
+
+===========
+
+# isi file
+listener 1883
+allow_anonymous true
+
+===========
+
+sudo systemctl restart mosquitto
+
+===========
+
+mosquitto_sub -h localhost -t "lora/sensors" -v
